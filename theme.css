@@ -1,0 +1,94 @@
+/*
+  Shared colour palette for nadaabbas444.github.io and every project page.
+
+  Built from two Color Hunt palettes Nada chose:
+    teal:  #003545  #00454a  #3c6562  #ed6363
+    navy:  #00204a  #005792  #d9faff  (its orange is not used)
+  The page sits on a teal-navy between the two, cards use the teal,
+  text and labels use the ice blue, and coral is the one warm colour.
+
+  Use it on any page:
+    <link rel="stylesheet" href="https://nadaabbas444.github.io/theme.css">
+
+  The page follows the visitor's light or dark setting. To fix one scheme,
+  set it on the root element: <html data-theme="dark"> or data-theme="light".
+
+  Roles:
+    --bg        page background
+    --panel     cards and raised surfaces
+    --code      code blocks, image placeholders
+    --line      borders and dividers
+    --line-2    stronger border, for outlined marks and frames
+    --ink       main text
+    --muted     secondary text
+    --accent    labels, links, arrows (ice blue)
+    --accent-2  headline emphasis and the main button (coral)
+    --accent-2-hover  the main button on hover
+    --accent-3  quiet second label colour, for dates and organisations (mint)
+    --on-accent text placed on an --accent or --accent-2 fill
+    --chip      tag background (blue);  --chip-2  alternative tag (sage)
+    --on-chip   text on a tag
+    --glow      rare highlight, such as a live or success state
+*/
+
+:root {
+  --bg: #f2fafb;
+  --panel: #ffffff;
+  --code: #e3f1f2;
+  --line: #cfe1e3;
+  --line-2: #9fbcbf;
+  --ink: #061e2d;
+  --muted: #47656b;
+  --accent: #005792;
+  --accent-2: #c44545;
+  --accent-2-hover: #a93a3a;
+  --accent-3: #2f6f69;
+  --on-accent: #ffffff;
+  --chip: #005792;
+  --chip-2: #3c6562;
+  --on-chip: #ffffff;
+  --glow: #2f6f69;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #061e2d;
+    --panel: #004e55;
+    --code: #0b5a60;
+    --line: #17606a;
+    --line-2: #5a9aa0;
+    --ink: #f2fdff;
+    --muted: #a9cdd2;
+    --accent: #5fd9ff;
+    --accent-2: #ff6b6b;
+    --accent-2-hover: #ff958f;
+    --accent-3: #6ff0d2;
+    --on-accent: #061e2d;
+    --chip: #005792;
+    --chip-2: #3c6562;
+    --on-chip: #d9faff;
+    --glow: #6ff0d2;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #061e2d;
+  --panel: #004e55;
+  --code: #0b5a60;
+  --line: #17606a;
+  --line-2: #5a9aa0;
+  --ink: #f2fdff;
+  --muted: #a9cdd2;
+  --accent: #5fd9ff;
+  --accent-2: #ff6b6b;
+  --accent-2-hover: #ff958f;
+  --accent-3: #6ff0d2;
+  --on-accent: #061e2d;
+  --chip: #005792;
+  --chip-2: #3c6562;
+  --on-chip: #d9faff;
+  --glow: #6ff0d2;
+  color-scheme: dark;
+}
